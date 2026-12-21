@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0141-linked-list-cycle) |
 | [0234-palindrome-linked-list](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0234-palindrome-linked-list) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0164-maximum-gap](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0169-majority-element) |
@@ -389,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/1122-relative-sort-array) |
 ## Binary Indexed Tree
@@ -410,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/0075-sort-colors) |
 | [1122-relative-sort-array](https://github.com/SuhanGhosh05-lgtm/Leetcode-submissions/tree/master/1122-relative-sort-array) |
 ## Data Stream
 |  |
